@@ -1,0 +1,115 @@
+ Australia_and_Oceania has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Northernmost_Europe has an insufficient number of remainig OGS (0). Skipping OGN.
+geo_d
+Satellite at: 9.86 flight-direction looking LCT is mounted at 139.4 deg to match next GEO at +98.8 degree (delta) longitude.
+Satellite at 9.86: anti-flight direction looking LCT is mounted at -140.9 deg to match previous GEO at -101.8 degree (delta) longitude.
+Satellite at: 108.61 flight-direction looking LCT is mounted at 169.7 deg to match next GEO at +159.4 degree (delta) longitude.
+Satellite at 108.61: anti-flight direction looking LCT is mounted at -139.4 deg to match previous GEO at -98.8 degree (delta) longitude.
+Satellite at: 268.05 flight-direction looking LCT is mounted at 140.9 deg to match next GEO at +101.8 degree (delta) longitude.
+Satellite at 268.05: anti-flight direction looking LCT is mounted at -169.7 deg to match previous GEO at -159.4 degree (delta) longitude.
+geo_e
+Satellite at: 0.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 0.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 40.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 40.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 80.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 80.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 120.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 120.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 160.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 160.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 200.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 200.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 240.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 240.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 280.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 280.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+Satellite at: 320.00 flight-direction looking LCT is mounted at 110.0 deg to match next GEO at +40.0 degree (delta) longitude.
+Satellite at 320.00: anti-flight direction looking LCT is mounted at -110.0 deg to match previous GEO at -40.0 degree (delta) longitude.
+leo_geo_f
+Satellite at: 0.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 0.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 60.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 60.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 120.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 120.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 180.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 180.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 240.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 240.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 300.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 300.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+leo_geo_g
+Satellite at: 0.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 0.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 60.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 60.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 120.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 120.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 180.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 180.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 240.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 240.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+Satellite at: 300.00 flight-direction looking LCT is mounted at 120.0 deg to match next GEO at +60.0 degree (delta) longitude.
+Satellite at 300.00: anti-flight direction looking LCT is mounted at -120.0 deg to match previous GEO at -60.0 degree (delta) longitude.
+leo_meo_geo_h
+Satellite at: 0.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 0.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 30.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 30.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 60.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 60.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 90.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 90.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 120.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 120.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 150.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 150.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 180.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 180.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 210.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 210.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 240.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 240.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 270.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 270.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 300.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 300.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 330.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 330.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+OGN Central_Asia only has 3 unused OGS (requested 7). Reducing OGN to all remaining OGS.
+OGN Central_Asia has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Central_Asia has an insufficient number of remainig OGS (0). Skipping OGN.
+[2026-12-10 08:23:38] octave: X11 DISPLAY environment variable not set
+[2026-12-10 08:23:38] octave: disabling GUI features
+[2026-12-10 08:23:39] Plane created with 10 satellites and RAAN/anomaly 1.3791 / 0
+[2026-12-10 08:23:39] WARNING: 80 P2Ps with incompatible spectral bands were found and will be removed
+[2026-12-10 08:23:39] WARNING: 2 out of 58 dynamic ports (e.g. Port #9 of Node 'Oberpfaffenhofen') are not in any p2p link
+[2026-12-10 08:23:40] 
+[2026-12-10 08:23:40] WARNING: Following dynamic port(s) not in any link:
+[2026-12-10 08:23:40]    Id   Port (node+port#)
+[2026-12-10 08:23:40]    --     ---------------
+[2026-12-10 08:23:40]    49  Oberpfaffenhofen 9
+[2026-12-10 08:23:40]    58         The Hague 9
+[2026-12-10 08:23:40] 
+[2026-12-10 08:23:42] error: parse error near line 76 of file /data/tool-chain/toolchain/onudron/onu/net/getSatStructs.m
+[2026-12-10 08:23:42] 
+[2026-12-10 08:23:42]   syntax error
+[2026-12-10 08:23:42] 
+[2026-12-10 08:23:42] 
+[2026-12-10 08:23:42] run_onudron.sh: 101: Error running onu.m with octave
+[2026-12-10 08:23:42] Command exited with non-zero status 1
+[2026-12-10 08:23:42] Done running ONUDRON. Took 0:04.04
+[2026-12-10 08:23:42] Resource usage:
+[2026-12-10 08:23:42]      0.47 user; 0.38 system; 21% CPU; (0k text; 0k data; 56472k max) mem
+[2026-12-10 08:23:42]      234312 inputs; 936 outputs; (107 major + 22281 minor) pagefaults; 0 swaps
+[2026-12-10 08:23:42] run_toolchain.sh: 122: error running ONUDRON
+run_toolchain.sh: 185: error running hydron toolchain
+Command exited with non-zero status 1
+Done running TOOLCHAIN. Took 0:04.31
+Resource usage:
+     0.57 user; 0.57 system; 26% CPU; (0k text; 0k data; 56472k max) mem
+     236416 inputs; 4416 outputs; (115 major + 36859 minor) pagefaults; 0 swaps
+run_simtb.sh: 101: error running toolchain
+root @ HydronUbuntu simtb v2.1.0 /data/tool-chain 
+└─▶ 
