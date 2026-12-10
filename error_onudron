@@ -1,36 +1,42 @@
+ngitude.
+Satellite at: 270.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 270.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 300.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 300.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
+Satellite at: 330.00 flight-direction looking LCT is mounted at 105.0 deg to match next GEO at +30.0 degree (delta) longitude.
+Satellite at 330.00: anti-flight direction looking LCT is mounted at -105.0 deg to match previous GEO at -30.0 degree (delta) longitude.
 OGN Central_Asia only has 3 unused OGS (requested 7). Reducing OGN to all remaining OGS.
 OGN Central_Asia has an insufficient number of remainig OGS (0). Skipping OGN.
 OGN Central_Asia has an insufficient number of remainig OGS (0). Skipping OGN.
-[2026-12-10 08:34:50] octave: X11 DISPLAY environment variable not set
-[2026-12-10 08:34:50] octave: disabling GUI features
-[2026-12-10 08:34:51] Plane created with 10 satellites and RAAN/anomaly 1.3791 / 0
-[2026-12-10 08:34:51] WARNING: 80 P2Ps with incompatible spectral bands were found and will be removed
-[2026-12-10 08:34:51] WARNING: 2 out of 58 dynamic ports (e.g. Port #9 of Node 'Oberpfaffenhofen') are not in any p2p link
-[2026-12-10 08:34:52] 
-[2026-12-10 08:34:52] WARNING: Following dynamic port(s) not in any link:
-[2026-12-10 08:34:52]    Id   Port (node+port#)
-[2026-12-10 08:34:52]    --     ---------------
-[2026-12-10 08:34:52]    49  Oberpfaffenhofen 9
-[2026-12-10 08:34:52]    58         The Hague 9
-[2026-12-10 08:34:52] 
-[2026-12-10 08:34:54] error: parse error near line 77 of file /data/tool-chain/toolchain/onudron/onu/net/getSatStructs.m
-[2026-12-10 08:34:54] 
-[2026-12-10 08:34:54]   syntax error
-[2026-12-10 08:34:54] 
-[2026-12-10 08:34:54] 
-[2026-12-10 08:34:54] run_onudron.sh: 101: Error running onu.m with octave
-[2026-12-10 08:34:54] Command exited with non-zero status 1
-[2026-12-10 08:34:54] Done running ONUDRON. Took 0:04.04
-[2026-12-10 08:34:54] Resource usage:
-[2026-12-10 08:34:54]      0.30 user; 0.52 system; 20% CPU; (0k text; 0k data; 56984k max) mem
-[2026-12-10 08:34:54]      230504 inputs; 936 outputs; (88 major + 22296 minor) pagefaults; 0 swaps
-[2026-12-10 08:34:54] run_toolchain.sh: 122: error running ONUDRON
+[2026-12-10 08:38:11] octave: X11 DISPLAY environment variable not set
+[2026-12-10 08:38:11] octave: disabling GUI features
+[2026-12-10 08:38:12] Plane created with 10 satellites and RAAN/anomaly 1.3791 / 0
+[2026-12-10 08:38:12] WARNING: 80 P2Ps with incompatible spectral bands were found and will be removed
+[2026-12-10 08:38:12] WARNING: 2 out of 58 dynamic ports (e.g. Port #9 of Node 'Oberpfaffenhofen') are not in any p2p link
+[2026-12-10 08:38:13] 
+[2026-12-10 08:38:13] WARNING: Following dynamic port(s) not in any link:
+[2026-12-10 08:38:13]    Id   Port (node+port#)
+[2026-12-10 08:38:13]    --     ---------------
+[2026-12-10 08:38:13]    49  Oberpfaffenhofen 9
+[2026-12-10 08:38:13]    58         The Hague 9
+[2026-12-10 08:38:13] 
+[2026-12-10 08:38:15] error: structure has no member 'dateformat'
+[2026-12-10 08:38:15] error: called from
+[2026-12-10 08:38:15]     getSatStructs at line 72 column 17
+[2026-12-10 08:38:15]     onu at line 75 column 14
+[2026-12-10 08:38:15] run_onudron.sh: 101: Error running onu.m with octave
+[2026-12-10 08:38:15] Command exited with non-zero status 1
+[2026-12-10 08:38:15] Done running ONUDRON. Took 0:04.05
+[2026-12-10 08:38:15] Resource usage:
+[2026-12-10 08:38:15]      0.30 user; 0.52 system; 20% CPU; (0k text; 0k data; 56208k max) mem
+[2026-12-10 08:38:15]      230896 inputs; 936 outputs; (97 major + 22304 minor) pagefaults; 0 swaps
+[2026-12-10 08:38:15] run_toolchain.sh: 122: error running ONUDRON
 run_toolchain.sh: 185: error running hydron toolchain
 Command exited with non-zero status 1
-Done running TOOLCHAIN. Took 0:04.28
+Done running TOOLCHAIN. Took 0:04.29
 Resource usage:
-     0.41 user; 0.66 system; 25% CPU; (0k text; 0k data; 56984k max) mem
-     231080 inputs; 4408 outputs; (90 major + 36832 minor) pagefaults; 0 swaps
+     0.44 user; 0.65 system; 25% CPU; (0k text; 0k data; 56208k max) mem
+     231592 inputs; 4408 outputs; (100 major + 36753 minor) pagefaults; 0 swaps
 run_simtb.sh: 101: error running toolchain
 root @ HydronUbuntu simtb v2.1.0 /data/tool-chain 
 └─▶ 
