@@ -1,4 +1,42 @@
- Australia_and_Oceania has an insufficient number of remainig OGS (0). Skipping OGN.
+─▶ ./config/run_config_generation.sh && ./run_simtb.sh leo_kepler_10sats --des finaltest
+Found 6 scripts.
+Generating schemas...
+Generating config...
+Generating scenario geo_ivory_3sats...
+GEO_Europe flight-direction looking LCT is mounted at 139.4 deg to match next GEO (GEO_Oceania) at +98.8 degree (delta) longitude .
+GEO_Europe anti-flight direction looking LCT is mounted at -140.9 deg to match previous GEO (GEO_America) at -101.8 degree (delta) longitude.
+GEO_Oceania flight-direction looking LCT is mounted at 169.7 deg to match next GEO (GEO_America) at +159.4 degree (delta) longitude .
+GEO_Oceania anti-flight direction looking LCT is mounted at -139.4 deg to match previous GEO (GEO_Europe) at -98.8 degree (delta) longitude.
+GEO_America flight-direction looking LCT is mounted at 140.9 deg to match next GEO (GEO_Europe) at +101.8 degree (delta) longitude .
+GEO_America anti-flight direction looking LCT is mounted at -169.7 deg to match previous GEO (GEO_Oceania) at -159.4 degree (delta) longitude.
+Generating scenario leo_2plane_22sats...
+Generating scenario leo_c_252sats...
+ogs selected for WalkerDelta_0.2.3 priority link: Florence
+Generating scenario leo_kepler_10sats...
+Generating scenario leo_kepler_full2planes...
+Generating scenario multi_layer_leo_meo_ring...
+leo_a
+OGN Northernmost_Europe only has 9 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN Northern_Africa only has 3 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN Northernmost_Europe has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Central_and_South_Africa only has 2 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN Southwestern_Europe has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Northern_Africa has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Southeastern_Europe only has 7 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN Central_Asia has an insufficient number of remainig OGS (1). Skipping OGN.
+OGN Northern_Africa has an insufficient number of remainig OGS (0). Skipping OGN.
+leo_b
+OGN Middle_East only has 11 OGS (requested 12). Reducing OGN to that number.
+leo_c
+OGN Australia_and_Oceania has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN South_America has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Asia only has 3 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN Northernmost_Europe only has 9 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN South_America has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Northern_Africa only has 3 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN South_America has an insufficient number of remainig OGS (0). Skipping OGN.
+OGN Northern_Europe only has 4 unused OGS (requested 10). Reducing OGN to all remaining OGS.
+OGN Australia_and_Oceania has an insufficient number of remainig OGS (0). Skipping OGN.
 OGN Northernmost_Europe has an insufficient number of remainig OGS (0). Skipping OGN.
 geo_d
 Satellite at: 9.86 flight-direction looking LCT is mounted at 139.4 deg to match next GEO at +98.8 degree (delta) longitude.
@@ -80,36 +118,35 @@ Satellite at 330.00: anti-flight direction looking LCT is mounted at -105.0 deg 
 OGN Central_Asia only has 3 unused OGS (requested 7). Reducing OGN to all remaining OGS.
 OGN Central_Asia has an insufficient number of remainig OGS (0). Skipping OGN.
 OGN Central_Asia has an insufficient number of remainig OGS (0). Skipping OGN.
-[2026-12-10 08:23:38] octave: X11 DISPLAY environment variable not set
-[2026-12-10 08:23:38] octave: disabling GUI features
-[2026-12-10 08:23:39] Plane created with 10 satellites and RAAN/anomaly 1.3791 / 0
-[2026-12-10 08:23:39] WARNING: 80 P2Ps with incompatible spectral bands were found and will be removed
-[2026-12-10 08:23:39] WARNING: 2 out of 58 dynamic ports (e.g. Port #9 of Node 'Oberpfaffenhofen') are not in any p2p link
-[2026-12-10 08:23:40] 
-[2026-12-10 08:23:40] WARNING: Following dynamic port(s) not in any link:
-[2026-12-10 08:23:40]    Id   Port (node+port#)
-[2026-12-10 08:23:40]    --     ---------------
-[2026-12-10 08:23:40]    49  Oberpfaffenhofen 9
-[2026-12-10 08:23:40]    58         The Hague 9
-[2026-12-10 08:23:40] 
-[2026-12-10 08:23:42] error: parse error near line 76 of file /data/tool-chain/toolchain/onudron/onu/net/getSatStructs.m
-[2026-12-10 08:23:42] 
-[2026-12-10 08:23:42]   syntax error
-[2026-12-10 08:23:42] 
-[2026-12-10 08:23:42] 
-[2026-12-10 08:23:42] run_onudron.sh: 101: Error running onu.m with octave
-[2026-12-10 08:23:42] Command exited with non-zero status 1
-[2026-12-10 08:23:42] Done running ONUDRON. Took 0:04.04
-[2026-12-10 08:23:42] Resource usage:
-[2026-12-10 08:23:42]      0.47 user; 0.38 system; 21% CPU; (0k text; 0k data; 56472k max) mem
-[2026-12-10 08:23:42]      234312 inputs; 936 outputs; (107 major + 22281 minor) pagefaults; 0 swaps
-[2026-12-10 08:23:42] run_toolchain.sh: 122: error running ONUDRON
+[2026-12-10 08:29:25] octave: X11 DISPLAY environment variable not set
+[2026-12-10 08:29:25] octave: disabling GUI features
+[2026-12-10 08:29:26] Plane created with 10 satellites and RAAN/anomaly 1.3791 / 0
+[2026-12-10 08:29:26] WARNING: 80 P2Ps with incompatible spectral bands were found and will be removed
+[2026-12-10 08:29:26] WARNING: 2 out of 58 dynamic ports (e.g. Port #9 of Node 'Oberpfaffenhofen') are not in any p2p link
+[2026-12-10 08:29:27] 
+[2026-12-10 08:29:27] WARNING: Following dynamic port(s) not in any link:
+[2026-12-10 08:29:27]    Id   Port (node+port#)
+[2026-12-10 08:29:27]    --     ---------------
+[2026-12-10 08:29:27]    49  Oberpfaffenhofen 9
+[2026-12-10 08:29:27]    58         The Hague 9
+[2026-12-10 08:29:27] 
+[2026-12-10 08:29:29] error: structure has no member 'start'
+[2026-12-10 08:29:29] error: called from
+[2026-12-10 08:29:29]     getSatStructs at line 69 column 16
+[2026-12-10 08:29:29]     onu at line 75 column 14
+[2026-12-10 08:29:29] run_onudron.sh: 101: Error running onu.m with octave
+[2026-12-10 08:29:29] Command exited with non-zero status 1
+[2026-12-10 08:29:29] Done running ONUDRON. Took 0:04.08
+[2026-12-10 08:29:29] Resource usage:
+[2026-12-10 08:29:29]      0.40 user; 0.45 system; 20% CPU; (0k text; 0k data; 56496k max) mem
+[2026-12-10 08:29:29]      231024 inputs; 936 outputs; (87 major + 22291 minor) pagefaults; 0 swaps
+[2026-12-10 08:29:29] run_toolchain.sh: 122: error running ONUDRON
 run_toolchain.sh: 185: error running hydron toolchain
 Command exited with non-zero status 1
-Done running TOOLCHAIN. Took 0:04.31
+Done running TOOLCHAIN. Took 0:04.33
 Resource usage:
-     0.57 user; 0.57 system; 26% CPU; (0k text; 0k data; 56472k max) mem
-     236416 inputs; 4416 outputs; (115 major + 36859 minor) pagefaults; 0 swaps
+     0.60 user; 0.53 system; 26% CPU; (0k text; 0k data; 56496k max) mem
+     231680 inputs; 4408 outputs; (89 major + 36659 minor) pagefaults; 0 swaps
 run_simtb.sh: 101: error running toolchain
 root @ HydronUbuntu simtb v2.1.0 /data/tool-chain 
 └─▶ 
